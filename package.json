@@ -22,9 +22,9 @@
     "preview": "pnpm --filter @marriage/web build && pnpm --parallel --filter @marriage/server --filter @marriage/web run --if-present preview:serve"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.89.0",
     "oxlint-tsgolint": "^7.0.2005",
     "typescript": "~7.0.2",
